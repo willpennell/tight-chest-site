@@ -1,0 +1,30 @@
+:root{color-scheme:light;--bg:#fff;--ink:#120f14;--late:#8a0018;--field:color-mix(in srgb,var(--bg) 88%,var(--ink));--soft:color-mix(in srgb,var(--ink) 78%,var(--bg))}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Neue Haas Grotesk Text Pro","Helvetica Neue",Inter,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2,.num{font-weight:700;letter-spacing:-.035em;line-height:1.02;overflow-wrap:anywhere}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(24px,3vw,34px);margin-bottom:20px}
+.wrap{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,48px)}section{padding-block:clamp(30px,4.5vw,60px)}.field{background:var(--field)}
+.tag{font-size:14px;color:var(--soft)}.late{color:var(--late);font-weight:700}
+.btn,button{font:inherit;font-weight:500;min-height:44px;padding:9px 18px;border:1.5px solid var(--ink);background:none;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;cursor:pointer}
+.btn.main,button[aria-pressed=true]{background:var(--ink);color:var(--bg)}:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:10px}ul{list-style:none;margin:0;padding:0}
+.li li{display:grid;grid-template-columns:20px 1fr auto;gap:14px;padding:11px 0;border-top:1px solid var(--ink)}
+.box{width:16px;height:16px;border:1.5px solid var(--ink);margin-top:4px}.box.done{background:var(--ink)}.box.over{border-color:var(--late);background:linear-gradient(135deg,transparent 46%,var(--late) 46% 54%,transparent 54%)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,6vw,84px)}@media(max-width:760px){.two{grid-template-columns:1fr}}
+#note:empty{display:none}#note{background:var(--ink);color:var(--bg);padding:10px 0;font-size:14px}
+#hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:stretch}
+#art{display:block;width:100%;height:100%;max-height:820px;aspect-ratio:1;object-fit:cover}
+#intro{padding:clamp(20px,4vw,56px);display:flex;flex-direction:column;justify-content:center;gap:10px;max-width:640px}
+#intro .num{font-size:clamp(84px,14vw,176px);margin:.08em 0 0 -.04em}#intro ol{margin:10px 0 16px;padding:0;list-style:none;columns:2}#intro ol li{padding:3px 0;font-weight:500}
+@media(max-width:700px){#hero{grid-template-columns:1fr}#art{max-height:none}}
+#chart{width:100%;display:block;overflow:visible}#chart text{font-size:14px;fill:var(--ink)}
+.tasks{columns:2;column-gap:64px;margin-top:20px}.tasks li{break-inside:avoid;grid-template-columns:20px 4.4em 1fr}.tasks .d{color:var(--soft)}@media(max-width:760px){.tasks{columns:1}}
+.key{display:flex;flex-wrap:wrap;gap:6px 20px;margin:14px 0 24px;font-size:14px}.key span{display:flex;gap:8px;align-items:center}.key .box{margin:0}
+.counts{display:flex;flex-wrap:wrap;gap:14px clamp(28px,6vw,90px);margin-bottom:14px}.counts .num{font-size:clamp(44px,7vw,84px)}#djs li{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
+dl{margin:0}dl div{display:grid;grid-template-columns:8em 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--ink)}dt{color:var(--soft)}dd{margin:0;white-space:pre-line;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+#login{min-height:100vh;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:28px;max-width:440px;margin:auto;padding:32px 20px}
+#login img{height:48px;display:block}#login form{width:100%;display:grid;gap:12px}#login label{font-weight:500}
+#login input{font:inherit;width:100%;min-height:48px;padding:10px 12px;border:1.5px solid var(--ink);border-radius:0;background:#fff;color:var(--ink)}
+#login button{justify-content:center}#login button:disabled{opacity:.6;cursor:wait}#say{color:var(--late);min-height:1.5em}
+#out{min-height:0;padding:0;border:0;text-decoration:underline;font-size:14px}
